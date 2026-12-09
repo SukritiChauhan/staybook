@@ -1,6 +1,12 @@
 package com.sukriti.staybook;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table(name= "hotels")
 public class Hotel {
+    @Id
+    @GeneratedValue(strategy=GenerationType.IDENTITY)
     private Long id;
     private String name;
     private String city;
