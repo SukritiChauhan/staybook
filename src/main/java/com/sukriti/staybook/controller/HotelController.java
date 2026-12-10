@@ -1,5 +1,7 @@
-package com.sukriti.staybook;
+package com.sukriti.staybook.controller;
 
+import com.sukriti.staybook.model.Hotel;
+import com.sukriti.staybook.service.HotelService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

@@ -1,4 +1,4 @@
-package com.sukriti.staybook;
+package com.sukriti.staybook.model;
 
 import jakarta.persistence.*;
 

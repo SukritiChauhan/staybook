@@ -1,5 +1,7 @@
-package com.sukriti.staybook;
+package com.sukriti.staybook.service;
 
+import com.sukriti.staybook.model.Hotel;
+import com.sukriti.staybook.repository.HotelRepository;
 import org.springframework.stereotype.Service;
 import java.util.List;
 import java.util.Optional;
